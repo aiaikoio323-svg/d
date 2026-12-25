@@ -1,13 +1,5 @@
 {
  "sent": {
-  "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/": 1793564030157,
-  "https://www.marktechpost.com/2026/10/31/vercel-labs-agent-desktop-computer-use/": 1793564030157,
-  "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/": 1793564030157,
-  "https://www.marktechpost.com/2026/10/31/factory-droid-1-0-frontier-harness/": 1793564030157,
-  "https://www.unite.ai/google-plans-support-for-shared-robots-txt-ai-training-control/": 1793564030157,
-  "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/": 1793564030157,
-  "https://www.unite.ai/what-is-flow-matching-a-faster-path-for-generative-ai/": 1793564030157,
-  "https://www.theguardian.com/lifeandstyle/2026/oct/31/ai-your-wingman-chatbots-transforming-dating": 1793564030157,
   "https://singularityhub.com/2026/10/31/this-weeks-awesome-tech-stories-from-around-the-web-through-october-31-2/": 1793564030157,
   "https://www.unite.ai/book-review-investing-in-ai-rob-may/": 1793564030157,
   "https://www.theguardian.com/fashion/2026/oct/31/a-listers-ai-stylists-high-street-brands-fashion-comeback": 1793564030157,
@@ -1995,8 +1987,20 @@
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOHg0Y1E1WmVJSkVsenBzYjlWT0Z3OE9mYUFsczhoV2c4S3gySUxxa1Y1OHlTcmUwQlVOb1hPc1ZsYk4xZlpmWFZpOFNnMjRCX3JyaVNjcmtWRlhWaUUzUGo4UUxCT1VZVTlsaEF2YmU3dkdGS19tbzc0N1JxZ3haT1V0LVd2MjE4OXNBdTloVzh2WHdMU1dyRWxJM3hhZ3hCN0xIUURSY0Jzdlh1ZFE0NkY5ZFFmZkRuME9ZSy0xM1BBcC1XQnhoWm1HaWJ2VXFLUmtR0gHYAUFVX3lxTE5qQ2xfcnl6TV93RjBHcWpSMXd1enJJY3lYeWJmdVBxcEt3SDhsbHdPVGp1X19WcTJRTTFtZ0hiUWpsN1dqTmJmZFRBeDdzeXgtd0lPaG9aejBrS1k4M2VYOE1ENENnVFJYRkFBZnBaSjJyWXY3UHdybzYwVDEwMFluNFV3bFpkc1Npa0ZWN3VQYkpPdGxRV1pYUXBMRGdLOEFrUzRka3lGemhCeVJHRTdqdFRoZXZOdU9ZRXE1V3pGSmZwcmlUaUlURi1NSFhfSGRMTjMyUld3Zw?oc=5": 1798189213272,
   "t#j3tezi": 1798189213272,
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5": 1798189248455,
-  "t#iacr0q": 1798189248455
+  "t#iacr0q": 1798189248455,
+  "https://simonwillison.net/2026/Dec/25/pelican-brass-band/": 1798216286801,
+  "t#mowxxf": 1798216286801,
+  "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/": 1798216380938,
+  "t#17s7wl0": 1798216380938,
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5": 1798216481003,
+  "t#16w053e": 1798216481003,
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5": 1798216527691,
+  "t#5qubcj": 1798216527691,
+  "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/": 1798216602284,
+  "t#1mvhkk9": 1798216602284,
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5": 1798216649969,
+  "t#141a8dw": 1798216649969
  },
- "totalSent": 982,
- "lastRun": 1798189248956
+ "totalSent": 988,
+ "lastRun": 1798216650469
 }
