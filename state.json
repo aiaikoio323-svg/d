@@ -1,17 +1,5 @@
 {
  "sent": {
-  "https://singularityhub.com/2026/10/31/this-weeks-awesome-tech-stories-from-around-the-web-through-october-31-2/": 1793564030157,
-  "https://www.unite.ai/book-review-investing-in-ai-rob-may/": 1793564030157,
-  "https://www.theguardian.com/fashion/2026/oct/31/a-listers-ai-stylists-high-street-brands-fashion-comeback": 1793564030157,
-  "https://thenewstack.io/opensearch-foundation-aws-elasticsearch/": 1793564030157,
-  "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code": 1793564030157,
-  "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/": 1793564030157,
-  "https://www.unite.ai/cisco-talos-details-volta-infostealers-llm-victim-ranking-stage/": 1793564030157,
-  "https://siliconangle.com/2026/10/31/can-enterprise-ai-pay-for-the-boom/": 1793564030157,
-  "https://www.theguardian.com/australia-news/2026/nov/01/artists-against-ai-proposal-anthony-albanese-grayndler-sydney-inner-west": 1793564030157,
-  "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/": 1793564030157,
-  "https://techcrunch.com/2026/10/31/4-days-left-how-techcrunch-founder-summit-helps-you-make-more-useful-connections-to-scale/": 1793564030157,
-  "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/": 1793564030157,
   "https://simonwillison.net/2026/Oct/31/datasette-llm/": 1793564030157,
   "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/": 1793564030157,
   "https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/": 1793564030157,
@@ -1999,8 +1987,20 @@
   "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/": 1798216602284,
   "t#1mvhkk9": 1798216602284,
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5": 1798216649969,
-  "t#141a8dw": 1798216649969
+  "t#141a8dw": 1798216649969,
+  "https://apps.apple.com/at/app/atlas-library/id6849308820": 1798234617764,
+  "t#1r7c18f": 1798234617764,
+  "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/": 1798234719020,
+  "t#4s2w18": 1798234719020,
+  "https://ai-policy.dev/": 1798234819733,
+  "t#1oer3zb": 1798234819733,
+  "https://vernolabs.ai/ai-incidents": 1798234876965,
+  "t#kawc2w": 1798234876965,
+  "https://news.ycombinator.com/item?id=51053729": 1798234896704,
+  "t#ur6902": 1798234896704,
+  "https://aiselfsvgs.com/": 1798234935629,
+  "t#sb4y0v": 1798234935629
  },
- "totalSent": 988,
- "lastRun": 1798216650469
+ "totalSent": 994,
+ "lastRun": 1798234936130
 }
