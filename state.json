@@ -1,18 +1,5 @@
 {
  "sent": {
-  "https://www.veludocs.com/blog/building-a-help-center-pipeline/": 1793731526314,
-  "t#9e7iwb": 1793731526314,
-  "https://www.semafor.com/article/11/03/2026/democrats-run-more-anti-tech-ads-amid-ai-boom": 1793731628741,
-  "t#11p22y1": 1793731628741,
-  "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/": 1793731799945,
-  "t#10lptug": 1793731799945,
-  "https://www.xurrent.com/blog/your-engineers-use-ai-to-write-more-code-wheres-the-ai-to-fix-it": 1793731828549,
-  "t#15fxmew": 1793731828549,
-  "https://www.unite.ai/innolights-first-near-package-optics-device-enters-early-production/": 1793731873795,
-  "t#5pxwwl": 1793731873795,
-  "https://chromewebstore.google.com/detail/animus-ai-blocker/ofpjilegndibkndcacajdgmkjicjgbck": 1793731890810,
-  "t#10f9w2r": 1793731890810,
-  "https://www.tomshardware.com/tech-industry/big-tech/cisco-gives-27-year-old-engineer-unlimited-ai-tokens-to-rewrite-98-percent-of-the-companys-legacy-code-in-24-months-president-plucks-former-startup-founder-telling-him-to-go-nuts": 1793731946639,
   "t#1q3pvkl": 1793731946639,
   "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries": 1793731974893,
   "t#x6ul6v": 1793731974893,
@@ -1999,8 +1986,21 @@
   "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12": 1798274611602,
   "t#dpjkk4": 1798274611602,
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5": 1798274707538,
-  "t#cybhms": 1798274707538
+  "t#cybhms": 1798274707538,
+  "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk": 1798298252880,
+  "t#brduo8": 1798298252880,
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5": 1798298252880,
+  "https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity": 1798298305299,
+  "t#1qbx8ip": 1798298305299,
+  "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/": 1798298410349,
+  "t#19k1nz0": 1798298410349,
+  "https://spectrum.ieee.org/analog-ai-chips": 1798298472967,
+  "t#1eeew50": 1798298472967,
+  "https://docs.abscore.app": 1798298487336,
+  "t#idtcnp": 1798298487336,
+  "https://news.ycombinator.com/item?id=51061446": 1798298557297,
+  "t#1tzky7w": 1798298557297
  },
- "totalSent": 1006,
- "lastRun": 1798274708039
+ "totalSent": 1012,
+ "lastRun": 1798298557798
 }
