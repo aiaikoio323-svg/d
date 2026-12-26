@@ -1,17 +1,5 @@
 {
  "sent": {
-  "https://simonwillison.net/2026/Oct/31/datasette-llm/": 1793564030157,
-  "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/": 1793564030157,
-  "https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/": 1793564030157,
-  "https://www.marktechpost.com/2026/11/01/nace-ai-open-sources-drex-max-v1-local-inference/": 1793564030157,
-  "https://www.wired.com/story/chatbots-are-leading-hikers-astray-with-dangerous-consequences/": 1793564030157,
-  "https://www.unite.ai/what-is-chunking-in-rag-how-document-splitting-shapes-answer-quality/": 1793564030157,
-  "https://spectrum.ieee.org/ai-slop-trust-science": 1793564030157,
-  "https://www.theguardian.com/artanddesign/2026/nov/02/ai-stealing-indigenous-australian-art-temu-slop-artist-says-ntwnfb": 1793564030157,
-  "https://thenewstack.io/patchmageddon-open-source-security22842502/": 1793564030157,
-  "https://www.unite.ai/bahrains-mumtalakat-arp-group-unveil-ai-driven-wholesale-bank-venture/": 1793564030157,
-  "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/": 1793564030157,
-  "https://www.unite.ai/affle-signs-definitive-agreement-to-acquire-ad-tech-company-perion/": 1793564030157,
   "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/": 1793570404060,
   "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/": 1793570493284,
   "https://www.unite.ai/klap-vs-submagic/": 1793570587291,
@@ -1999,8 +1987,20 @@
   "https://news.ycombinator.com/item?id=51053729": 1798234896704,
   "t#ur6902": 1798234896704,
   "https://aiselfsvgs.com/": 1798234935629,
-  "t#sb4y0v": 1798234935629
+  "t#sb4y0v": 1798234935629,
+  "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day": 1798249570369,
+  "t#1cno5xp": 1798249570369,
+  "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/": 1798249583448,
+  "t#1umdu35": 1798249583448,
+  "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks": 1798249686486,
+  "t#1jei6r3": 1798249686486,
+  "https://news.ycombinator.com/item?id=51055400": 1798249729288,
+  "t#kyziuf": 1798249729288,
+  "https://news.ycombinator.com/item?id=51055282": 1798249778327,
+  "t#8zkr5n": 1798249778327,
+  "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12": 1798249801608,
+  "t#1k75jai": 1798249801608
  },
- "totalSent": 994,
- "lastRun": 1798234936130
+ "totalSent": 1000,
+ "lastRun": 1798249802109
 }
