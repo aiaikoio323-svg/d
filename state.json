@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#1q3pvkl": 1793731946639,
-  "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries": 1793731974893,
-  "t#x6ul6v": 1793731974893,
-  "https://cloudy.chat": 1793748904211,
-  "t#147xo85": 1793748904211,
-  "https://medium.com/@saitoken330/my-personal-views-on-ai-as-an-illustrator-661642e4ddc5": 1793748969545,
-  "t#xzj995": 1793748969545,
-  "https://github.com/anthropics/FlashProve": 1793749042643,
-  "t#jvzsxy": 1793749042643,
-  "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/": 1793749059638,
-  "t#1mdetec": 1793749059638,
-  "https://www.unite.ai/ntt-data-opens-12mw-ai-ready-jakarta-data-center-launches-apn-connect/": 1793749087629,
   "t#15ojv79": 1793749087629,
   "https://madrobot.blog/2026/11/03/siri-ai-app-skills-developers-ios-27-3/": 1793749145518,
   "t#1efdg1w": 1793749145518,
@@ -1999,8 +1987,20 @@
   "https://docs.abscore.app": 1798298487336,
   "t#idtcnp": 1798298487336,
   "https://news.ycombinator.com/item?id=51061446": 1798298557297,
-  "t#1tzky7w": 1798298557297
+  "t#1tzky7w": 1798298557297,
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": 1798314148124,
+  "t#1d77vsm": 1798314148124,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5": 1798314252447,
+  "t#1l22ban": 1798314252447,
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5": 1798314305514,
+  "t#16b9rtl": 1798314305514,
+  "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/": 1798314466448,
+  "t#134u0s7": 1798314466448,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjlXNHdhN0VKdkVNWUcwZDM5Q1EwTEV4YzVBQ3ptNUlBaC1IX1l0WUtmcWVsWHRoclBrYnFBTXMzNnQ4ODNaOEV6ZFE1bEpTVXMzcjlnbWZwZDhpc1UybmNTN0l6dXV4UWhVNi1uOVRLbXZmV3RkOE9GNkctSlhIMmdKZ3FDNXc3T19UV25HYzNmcG9GRnh0VjRHYUhEQms?oc=5": 1798314546877,
+  "t#1egb2jk": 1798314546877,
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5": 1798314649834,
+  "t#1s1spzv": 1798314649834
  },
- "totalSent": 1012,
- "lastRun": 1798298557798
+ "totalSent": 1018,
+ "lastRun": 1798314650335
 }
