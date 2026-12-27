@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#z5mysa": 1793791082536,
-  "https://www.unite.ai/cerillion-26-2-extends-ai-from-customer-care-to-churn-prediction/": 1793791113756,
-  "t#1fv0xsq": 1793791113756,
-  "https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/": 1793818380167,
-  "t#1d8gm9v": 1793818380167,
-  "https://techcrunch.com/podcast/building-on-open-source-ai-hugging-faces-policy-chief-on-the-costs-risks-and-trade-offs/": 1793818396912,
-  "t#16pcdtq": 1793818396912,
-  "https://www.unite.ai/baseten-launches-grid-to-route-and-govern-enterprise-ai-coding/": 1793818436239,
-  "t#8ntt4l": 1793818436239,
-  "https://www.unite.ai/conductor-joins-meta-and-will-shut-down-its-coding-agent-cloud/": 1793818471044,
-  "t#svjmpd": 1793818471044,
-  "https://www.theguardian.com/film/2026/nov/03/china-first-ai-generated-film-flops-cinema-future": 1793818486926,
   "t#1edprtk": 1793818486926,
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YQjVPVFlFY1JOZ3M4cDUzYTZNa1QyTm1VT3pIVk9sNjNKdTd1ZlljcVN0WXpVOHlkbnA1UWRITDI5MDgxSS1vS1dZVE1iY3dEejIyZHBFYnlSMWZSOFlwLVlRUGVPR1FpSEM0eGwyRzM2M0RMNnc?oc=5": 1793818518897,
   "t#1lgjq7q": 1793818518897,
@@ -1999,8 +1987,20 @@
   "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOQlRuZ0c1QnNoalFHVlktOGZ2NzU2al9rZVZMRmNRdWctTnE1NlIxUS0teVpzZGM2MWtkZWxCb1M5WUhfd0xNXzNPUERkNHNuTmN6eFVOQnB6bFVadkczb2hJZ0xERFdscFA1YWlZV19XcUJRVXhNWlBSWHZOY3puWHdzV2RVemZtZ0JwYmtKa0cxYVE2NkYtazFkbm5DaDRuNUFMZFNkai1POG9QRU8xZ3JKZG1QbFBUSVFaZE9xMEM2dHB6TjJOdFhYZl95SmhWMHY1bko5TlI4OXhfc2FMd3Y4Q1VpR2EzMjFhRjhvcV9xVDFEWlZtUUhydTB6cWQ5OTRURE53dW5oSmVSNXc2bHJ0NGhaR3JEQkxyTC1lUnpKVEJ6U0w3Zl9NRGFOWElqbGpFeV9iRzR5Ylg4WkFGZERxRnBGVENMdjF3bUZ0WGdCRTMwaURQODEtZHhGUkdBZTgzaVlESkJzZ9IB7wJBVV95cUxNZ2xpTUdnOWJqcXU0djA4SDRrb3p4OHhIYVlxVG5zLUVRUlNtSFVUOFZWLWFBclg0a0JpWlZmMmJndTB4Vlo1ZzRPSlJMa3JrMUFMWU5NMnRfMFozZ1VXOTVfRXZsMnF1ekF5eVhYWGNaSkJQV0l6eVphVGVqS0swcXRzVENNT0pyZi0zQWZPVXF4Z2R5aHRnc1pSZms3b3BLQjdDc2YxNDRMejdJdFF3RW5NTml3a1JkVHNueW5MZlRXY3BEOGYtVVBnMWdKd1FRRW9CaWMtSElpMnJTenVna0VlT3laanJsU0xOMFRURXhEQXQ2LVRCamFCa1JxXzFFNjZBZk54Z3hLX0VKZ2h5RWx6THp5OUU0MS1DR1VPcnNLRnVwYXotUk1wT0VuMWdCU1I0VkREaWhUelU4QV81NHlBQ0dUZWFOc3RfQ3A2cjRScWJxMm9PeXpReVJvMlA0cmhRMmdOekhyYjFnRjNR?oc=5": 1798364098006,
   "t#1lix1k7": 1798364098006,
   "https://news.ycombinator.com/item?id=51071682": 1798364220182,
-  "t#j1bnw8": 1798364220182
+  "t#j1bnw8": 1798364220182,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5": 1798389556762,
+  "t#1o1ad0q": 1798389556762,
+  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTkJOMmE2MWNEQXljLU9tcmh1UV82bm11ZTNuWEZLbTZrSDRreXMwOUVCckw5dnZybFhLekVPY29UY2tfZW5pZVBLVGh0N1M3cmQ2LUpVaG12NHhNUWUtblZHLW5GaXJlczJVbkRmczVESGVGZ0VkWmZwRTJIdnc0REtubHJEblRzaF81VGRyUUNKdGtjWnZyNmU1RTNNTE1IaGx3YkMtakZRY1NvQnR3WVdWWlVlSHFfUUZfLUFCdmNiclBTZG05STZ4MzZvbTNBOGRxTUoyY0k0Ql9fVUtQTzRNT3hrWmRBLURyMVh6MjgyaEtaWTczZjNNcw?oc=5": 1798389608664,
+  "t#15gwghp": 1798389608664,
+  "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/": 1798389709243,
+  "t#ey0049": 1798389709243,
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": 1798389764027,
+  "t#1efb8hj": 1798389764027,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5": 1798389839980,
+  "t#mluo3a": 1798389839980,
+  "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5": 1798389939565,
+  "t#qb01bx": 1798389939565
  },
- "totalSent": 1036,
- "lastRun": 1798364220683
+ "totalSent": 1042,
+ "lastRun": 1798389940065
 }
