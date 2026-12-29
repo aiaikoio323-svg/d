@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#j1dcmu": 1793958754438,
-  "https://opensource.googleblog.com/2026/10/introducing-elephant-goldfish-model-plugin.html": 1793958858969,
-  "t#1d6tv54": 1793958858969,
-  "https://www.anthropic.com/research/how-researchers-use-claude": 1793958882611,
-  "t#29l67j": 1793958882611,
-  "https://www.scmp.com/tech/big-tech/article/3373295/how-democratic-sweep-could-slow-ai-growth-us-and-help-chinas-ambitions": 1793958931698,
-  "t#1erpb6k": 1793958931698,
-  "https://palettevault.github.io/blog/ai-development-2026/": 1793958941758,
-  "t#52a4lj": 1793958941758,
-  "https://www.theguardian.com/business/2026/nov/06/global-stocks-plunge-amid-ai-slowdown-fears-after-democrats-midterm-triumph": 1793958956125,
-  "t#v2p0ze": 1793958956125,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pblFrUWRSdVdRbVlzODdhVUJRcklwdmlGeFhCRGdIZ1BYNVpITGdmRlJBQW93TXdqa3JfcTl5VkdkZzBGTWdZVEdSVnNPS1BEbEtxcVVtMDA?oc=5": 1793958956125,
   "t#1j915lt": 1793958956125,
   "https://www.reddit.com/r/MachineLearning/comments/1xpinfr/weightspace_programming_vs_lora_on_4_real_bugs/": 1793986080981,
   "t#1pt2v67": 1793986080981,
@@ -1999,8 +1987,20 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFmZEV4NDlLU3JtN0U2VFgyMTU0UXVmUGJHRnNjb25QZ2Eya2RDbXpjNFJjdjdJSXV1MXZ0UFF5SWFZOG5Bemd2dHZEUmx4RUlBRGtnWWx1dHd1YjNWQjYzN3JKUHhnTFdWX2prT0FZMDBZMzFCZjQxQzBoZG1JMVdaZVVHcmhPdjRPUHpQWm91QWxMT29WOV8yV3dRNkRGdXc?oc=5": 1798511225629,
   "t#13qih5v": 1798511225629,
   "https://www.unite.ai/emotiv-plans-brain-controlled-humanoid-demonstration-at-ces/": 1798511271457,
-  "t#1dyqsh1": 1798511271457
+  "t#1dyqsh1": 1798511271457,
+  "https://www.unite.ai/agibot-unveils-nora-humanoid-concept-for-entertainment-and-retail/": 1798538377479,
+  "t#bih7wr": 1798538377479,
+  "https://www.unite.ai/south-korean-ministries-issue-voluntary-humanoid-safety-guide/": 1798538475351,
+  "t#1lpwdnv": 1798538475351,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZG5keS1LUjFwS1BlZ2VhaFo1RFliaFhoczBOZ1dXaTBiUGFUOUlwdWRsWFYzWS0xWEhGZFhzSFhzNFZOanNMcVdTOVhwV2ZrbjVUUGd0dUVhV2NxeUU0OEpyeFBJbGRRRVk4aVdzMTBwT2lQY3o0TkdhZklvUnFqMFdpYWEtWHc5SUQ0TERMbXBKNEliTC1rd1E2eFpWeEtEWW5kSUt4cFFSN3NWa3Y0bHRB0gG3AUFVX3lxTE9ORGpLQkZPMjlYNGs3eFVjejY0VEM5SzRGUTZMNWkwTFotdDhOcmRUOUZqY3JuTHhJc3FaTlVkaXZYYWhYRDNDeDdUbnJmUWI1bWk5a1lqejJxaXZMT3Q4TG1rSmZZc3dtdlYwUGxuOVBDTGI5cVpXcDE3enlYeHl5UTZzbU13YjVmQUZvOU01ZW9aWWhyOXNGSk50RlFyMjdBYjlsbmwtaEp5WFFPaUJwNUFOak1qMA?oc=5": 1798538659882,
+  "t#1hezezn": 1798538659882,
+  "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/": 1798538705520,
+  "t#dhfl6b": 1798538705520,
+  "https://www.unite.ai/kakao-begins-closed-beta-for-hearts-ai-agent-in-kakaotalk/": 1798538720498,
+  "t#1qqyii3": 1798538720498,
+  "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/": 1798538778350,
+  "t#1jf4ymf": 1798538778350
  },
- "totalSent": 1072,
- "lastRun": 1798511271958
+ "totalSent": 1078,
+ "lastRun": 1798538778850
 }
