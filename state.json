@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#1ncl9t3": 1794003793898,
-  "https://www.bloomberg.com/news/articles/2026-11-06/microsoft-is-winding-down-oracle-deal-to-rent-ai-cloud-capacity": 1794003845434,
-  "t#1q485ay": 1794003845434,
-  "https://www.reddit.com/r/MachineLearning/comments/1xpp7z5/looking_to_connect_with_people_working_on/": 1794003946811,
-  "t#1k48ar": 1794003946811,
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTE9Sc3VRajM0c3ktNUViLWFNVndCQWNNRldQRTNma3I1WDF2emFvcjRJNlNNTldwVFRua3pVa0F0YjM4MFZGeFhDN3o4aG5mdW1rbVRZTGotaWtRNTN2TE1QWWxXeExrY2pJcVFjRFZHeU40MENlRmcxZ1ZORzNBQWtMRGZKUDk4MklQdDJ4TkJOdWg2eHFyWW1jV0w?oc=5": 1794004047731,
-  "t#124w6ac": 1794004047731,
-  "https://freelancer.svoxx.com/int/en": 1794004151378,
-  "t#27ygs9": 1794004151378,
-  "https://www.unite.ai/anthropic-ipo-valuation-expectations-fall-after-technology-selloff/": 1794004169167,
-  "t#19uktcn": 1794004169167,
-  "https://x.com/ElonMusk/status/2118884500201787770": 1794018128208,
   "https://x.com/ElonMusk/status/2118881284743483488": 1794018227996,
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/": 1794018236330,
   "t#171koza": 1794018236330,
@@ -1999,8 +1987,20 @@
   "https://www.unite.ai/sony-interactive-entertainment-notifies-users-of-ai-training-terms/": 1798567279998,
   "t#1x9j76r": 1798567279998,
   "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/": 1798567295134,
-  "t#1e2357f": 1798567295134
+  "t#1e2357f": 1798567295134,
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": 1798587054181,
+  "t#hoi3c1": 1798587054181,
+  "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/": 1798587100030,
+  "t#gm71dv": 1798587100030,
+  "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations": 1798587149450,
+  "t#m969jy": 1798587149450,
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5": 1798587218522,
+  "t#6xbww2": 1798587218522,
+  "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0/": 1798587351328,
+  "t#11i4g6u": 1798587351328,
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798587414308,
+  "t#1pbas95": 1798587414308
  },
- "totalSent": 1084,
- "lastRun": 1798567295634
+ "totalSent": 1090,
+ "lastRun": 1798587414808
 }
