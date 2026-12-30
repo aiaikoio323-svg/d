@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#1ojtefn": 1794042966226,
-  "https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/": 1794043074162,
-  "t#1e0kylw": 1794043074162,
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vU3IyS0tTTXhDS0NLX0ZSbU9ZSHJxV0pxN1pTN0I3dWNfUmNZemUwRVBfVXFSX0x5ZzRNWTFRSGhTc2YwcG5TdjNXUUdhamhDUVNaa1VlWENiNm8?oc=5": 1794043094591,
-  "t#zhetkp": 1794043094591,
-  "https://www.reddit.com/r/MachineLearning/comments/1xq06wu/try_my_dang_hardest_to_come_up_with_novel/": 1794043200515,
-  "t#1gp0c9h": 1794043200515,
-  "https://www.theguardian.com/money/2026/nov/07/can-ai-save-you-money-heating-bill": 1794043227304,
-  "t#ofg1dk": 1794043227304,
-  "https://www.reddit.com/r/MachineLearning/comments/1xpzqjy/iclr27_received_a_review_that_seems_to_be_for_an/": 1794043291279,
-  "t#1f04z9l": 1794043291279,
-  "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review": 1794067020099,
   "t#xoezpt": 1794067020099,
   "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government": 1794067123768,
   "t#relpy4": 1794067123768,
@@ -1999,8 +1987,20 @@
   "https://tasteshift.applaunchpage.com": 1798602556490,
   "t#bf17vz": 1798602556490,
   "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas": 1798602606567,
-  "t#1o4ga01": 1798602606567
+  "t#1o4ga01": 1798602606567,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5": 1798629486899,
+  "t#1gyxn40": 1798629486899,
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": 1798629547757,
+  "t#ekjvgl": 1798629547757,
+  "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 1798629741198,
+  "t#1bgc11": 1798629741198,
+  "https://www.youtube.com/watch?v=8Tm5ezSV0cA": 1798629818794,
+  "t#1vi6ira": 1798629818794,
+  "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/": 1798629854569,
+  "t#1hm0z6n": 1798629854569,
+  "https://www.unite.ai/kaeri-launches-on-premises-ai-agent-portal-for-all-employees/": 1798629956182,
+  "t#2njox3": 1798629956182
  },
- "totalSent": 1096,
- "lastRun": 1798602607069
+ "totalSent": 1102,
+ "lastRun": 1798629956682
 }
