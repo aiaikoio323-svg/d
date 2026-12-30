@@ -1,17 +1,5 @@
 {
  "sent": {
-  "https://x.com/ElonMusk/status/2118881284743483488": 1794018227996,
-  "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/": 1794018236330,
-  "t#171koza": 1794018236330,
-  "https://www.unite.ai/crusoe-hands-google-a-pre-developed-wyoming-ai-data-center-site/": 1794018236330,
-  "t#1d27z5x": 1794018236330,
-  "https://x.com/ElonMusk/status/2118880932014997910": 1794018263219,
-  "https://www.reddit.com/r/MachineLearning/comments/1xpu5g0/iclr_position_paper_criticized_for_lacking/": 1794018286039,
-  "t#y3zsaa": 1794018286039,
-  "https://x.com/ElonMusk/status/2118876612544561449": 1794018336230,
-  "https://www.reddit.com/r/MachineLearning/comments/1xq1f1m/are_iclr_2027_reviews_unusually_shallow_this_year/": 1794042966226,
-  "t#m1dozm": 1794042966226,
-  "https://www.reddit.com/r/MachineLearning/comments/1xpc9sh/iclr_2027_reviews_are_out_d/": 1794042966226,
   "t#1ojtefn": 1794042966226,
   "https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/": 1794043074162,
   "t#1e0kylw": 1794043074162,
@@ -1999,8 +1987,20 @@
   "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0/": 1798587351328,
   "t#11i4g6u": 1798587351328,
   "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798587414308,
-  "t#1pbas95": 1798587414308
+  "t#1pbas95": 1798587414308,
+  "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": 1798602304176,
+  "t#2yzaol": 1798602304176,
+  "https://www.wikis.ai": 1798602356185,
+  "t#182sfd0": 1798602356185,
+  "https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md": 1798602459120,
+  "t#6b674u": 1798602459120,
+  "https://picstrip-photo-booth.vercel.app/": 1798602508688,
+  "t#1oyr5u5": 1798602508688,
+  "https://tasteshift.applaunchpage.com": 1798602556490,
+  "t#bf17vz": 1798602556490,
+  "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas": 1798602606567,
+  "t#1o4ga01": 1798602606567
  },
- "totalSent": 1090,
- "lastRun": 1798587414808
+ "totalSent": 1096,
+ "lastRun": 1798602607069
 }
