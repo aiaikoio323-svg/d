@@ -1,17 +1,5 @@
 {
  "sent": {
-  "t#1rlzmjk": 1794082474390,
-  "https://www.nytimes.com/2026/11/06/science/ai-exponential-time-hypothesis.html": 1794082578493,
-  "t#1qz8473": 1794082578493,
-  "https://www.theguardian.com/us-news/2026/nov/07/faa-digital-air-traffic-control-tower-technology": 1794082597813,
-  "t#1y22cn1": 1794082597813,
-  "https://gamesexplained.com/c64/stunt-car-racer/opponents.html": 1794082645898,
-  "t#1o55js2": 1794082645898,
-  "https://www.backblaze.com/blog/why-the-best-ai-clouds-dont-run-on-flash-alone/": 1794082659487,
-  "t#85aouc": 1794082659487,
-  "https://github.com/ggmm82/righaven": 1794082679901,
-  "t#xkxrk5": 1794082679901,
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1VmQjZaSFpBNlM4eXNWWGdfZ05kR1p6SnhJMVh2OURjd0t3Nl9kUHBiS3pXUzRfVDlOcUY4UUI2ejZ0RWZfd2gwbEl6WWhMWE5xNDd1SkxZVWhXVjNsWWRRRm45bl9VVFVCMkxQRjdDOU42ekhTWUoyMFhjZUtxazByTFhxYTVZb3l5RGlHT0xlaTFOQTVkbVpVLTJPeW8tRkZXbTFuQU5XSzNJTnF2dUo0MA?oc=5": 1794094744393,
   "t#texmcc": 1794094744393,
   "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/": 1794094850802,
   "t#1i9hzsj": 1794094850802,
@@ -1999,8 +1987,20 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5": 1798656585143,
   "t#1n8a094": 1798656585143,
   "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/": 1798656685373,
-  "t#178sse0": 1798656685373
+  "t#178sse0": 1798656685373,
+  "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/": 1798675499221,
+  "t#16tf50a": 1798675499221,
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/": 1798675575803,
+  "t#1nicc7e": 1798675575803,
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUJfUmZPb0F6SWoxWEtXVFVBMmRDU3JCcEJseUFxUndHRk1uX3hKUEZxNUlnTTgtQndYeWFKdnJMeGJSeXluZ0FmWUNQbUJOVFIxUGhRTWJkenVxcUZXS2pxOEdYZ05ONllveThBekNGVkhna29BT3NJOExmNDJZUlZCYTdxOTF5V0E5a1NIWUVoT1k?oc=5": 1798675628594,
+  "t#19tjbk4": 1798675628594,
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5": 1798675672227,
+  "t#8j2jmf": 1798675672227,
+  "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/": 1798675773003,
+  "t#pj3ia8": 1798675773003,
+  "https://www.unite.ai/synthesys-review/": 1798675874536,
+  "t#1jgjud2": 1798675874536
  },
- "totalSent": 1108,
- "lastRun": 1798656685873
+ "totalSent": 1114,
+ "lastRun": 1798675875037
 }
