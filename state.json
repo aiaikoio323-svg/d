@@ -1,19 +1,5 @@
 {
  "sent": {
-  "https://0rwx.com": 1794154817924,
-  "t#ivye1s": 1794154817924,
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVpyNXZKNm9uMEMxT3RaOTVleFdxeVpuRm51bDlWTkZER1kyb0xkWHF6Snkxc2JzWVBwZzFMeVc5RmVTZHphSXlIN1JhaUhxM0pRcGQwdHFlU2tVLWM2ZlVDYllDYW1zX0lURndhVXFfejcwS3hwcWpVRWd4SC1YNDdIYXJrdENwZ2pwaVltZXJ0ZGNodUFobw?oc=5": 1794154920974,
-  "t#a6gvk4": 1794154920974,
-  "https://inhouse.jurex.ai/login": 1794155022888,
-  "t#avrz5w": 1794155022888,
-  "https://x.com/ElonMusk/status/2119450646143537211": 1794155122072,
-  "https://x.com/ElonMusk/status/2119450198007337418": 1794155222517,
-  "https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up": 1794155327798,
-  "t#14xx8ox": 1794155327798,
-  "https://github.com/secureakira-tech/early-music-ipa-guide": 1794170732847,
-  "t#17377zz": 1794170732847,
-  "https://www.unite.ai/nvidia-board-opens-review-after-reported-foreign-intelligence-effort/": 1794170747619,
-  "t#1961q61": 1794170747619,
   "https://useskribble.com": 1794170762099,
   "t#1r1kom6": 1794170762099,
   "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy": 1794170776243,
@@ -1999,8 +1985,22 @@
   "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/": 1798751101136,
   "t#1ed3kyl": 1798751101136,
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798751118603,
-  "t#hysezu": 1798751118603
+  "t#hysezu": 1798751118603,
+  "https://simonwillison.net/2027/Jan/1/ben-collins/": 1798768465153,
+  "t#1lgvxmd": 1798768465153,
+  "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/": 1798768514229,
+  "t#udtkh7": 1798768514229,
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5": 1798768614611,
+  "t#1svb6v1": 1798768614611,
+  "https://simonwillison.net/2026/Dec/31/unkernel/": 1798768661245,
+  "t#12dec95": 1798768661245,
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": 1798768707390,
+  "t#z18p4k": 1798768707390,
+  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/": 1798768707390,
+  "t#1w1e1bd": 1798768707390,
+  "https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/": 1798768809663,
+  "t#igb2ya": 1798768809663
  },
- "totalSent": 1132,
- "lastRun": 1798751119103
+ "totalSent": 1138,
+ "lastRun": 1798768810164
 }
