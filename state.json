@@ -1,17 +1,5 @@
 {
  "sent": {
-  "https://useskribble.com": 1794170762099,
-  "t#1r1kom6": 1794170762099,
-  "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy": 1794170776243,
-  "t#10vb1mz": 1794170776243,
-  "https://playground.alephapc.com/": 1794170783811,
-  "t#vftlef": 1794170783811,
-  "https://github.com/avivgerz-hue/vibe-shield": 1794170791363,
-  "t#1yl9w7t": 1794170791363,
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2RWSl9VZUVIaTBEQkpKUFB5cG1qWHhaZHJuaVhPSDBfWDVId0wySFZMT0FGXy1VdWJzMjlOZHJHYkwtUUxLWVlUd1RySE5FMWp5VlMweGxrTkVtVFNHSUFwZWtUOTdVM3NlRVc2TWJNUmpETUdkUVptVzR2bVViVlJBRXFWNUxlZW0tTmRjdmo?oc=5": 1794185358866,
-  "t#okif52": 1794185358866,
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0pjQ3BqWnFTMHRZQTVMM0NKR0FIN3RFUnZadVNsY0N5cGV2VkEzeFRtSUhhOEtZLUNyVDBMa05vZDdIS05Qa0s2QUhNWTRJZ3F1OE11SG53RFYtY1pPeWFIQ1d3YTJkNFNyaS11aUJ5UU1zU3pWQ08wNXJ2N2lVajJnblJSLUh4Zks2TTdaaXRVWFpKdEJRMTM3c2hPRy11aXpDTlM3cw?oc=5": 1794185358866,
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEFPMDdVaVY0cXkwZ3V6LWtkdGRIYklObXNTRXZ4dF9ETFNGT0tfNWxCUEpxZmtzQVNtSTRKQkpzcFhuX1NHbWxuWnc5Vjd1MUNvUWcyNHZ0T3ZHc1FKeGlLamtoaWRaclV6cmdmUzAtS0tOdUhrNXNXLXl4VV9kQUtXajVOQ1lESzAyNXFRTUx6QXlNOXlTYWhjUE9vYWd4RUlB?oc=5": 1794185408207,
   "t#bzzomr": 1794185408207,
   "https://www.reddit.com/r/MachineLearning/comments/1xrdn7p/loraconditioned_model_skips_the_first_line_of_its/": 1794185459652,
   "t#wbhtqh": 1794185459652,
@@ -1999,8 +1987,20 @@
   "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/": 1798768707390,
   "t#1w1e1bd": 1798768707390,
   "https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/": 1798768809663,
-  "t#igb2ya": 1798768809663
+  "t#igb2ya": 1798768809663,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW1FQWxobFRDenlJelkySVNvM1J2d2t5WnRtclYtTlEtTUViQ3FlZXRXMy12bE5ST2dESkIwZkhBRUhXcDBQTW1xMHFLMVRLOXhURGxEQkR3N2NKWm5YcXFybHItLXBzRWw0dlZxU1haVHZ2WkN3UGEyMW9fMmhfeWhqbFR1a2VtLWQ4VXpQdTBhYk9KcERDelJ6bXVXbDV2U0h1cV9fNkFTZGJoZWtEVg?oc=5": 1798796445136,
+  "t#1vs5wcp": 1798796445136,
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5": 1798796454601,
+  "t#1edvy8t": 1798796454601,
+  "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/": 1798796532407,
+  "t#90buqq": 1798796532407,
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5": 1798796661803,
+  "t#qswg55": 1798796661803,
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxPV21JdTBlY3Q1OHo5aTRVTlR0clUtM1JNc3h0WkQ0LTJzbVFYLVBQUklCd2FyT3E4b1JnaVFuNy1QSGpudWNxNGtvcS12a1RhVm5Lby15aGtKWlZaeFQ0RjVreG5HSXk2SkJlVE9pSkxLRXhYdGZ0LWJlOGo1TXVwLUFzeUdSQUhTYVpzVmI5c1hlckRfRWNMMkdTTVJ2VWpWWE9VMHFHU1U2RmFtWEVfYk1xOThhdHV1UUpna2tfODdlOFNyN3hWems5LUpRdUZVaFhmYU9uSWNVaW1oZnQwdkMwcm9uWTdEZUFOV0lOdkprY1Z0MGlNRE13UDRlRmpkNm45OQ?oc=5": 1798796699814,
+  "t#b43rz1": 1798796699814,
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5": 1798796777137,
+  "t#1ala0v": 1798796777137
  },
- "totalSent": 1138,
- "lastRun": 1798768810164
+ "totalSent": 1144,
+ "lastRun": 1798796777638
 }
