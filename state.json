@@ -1,17 +1,5 @@
 {
  "sent": {
-  "https://www.unite.ai/synthetic-audiences-ai-marketing-creative-unpredictability/": 1794249945500,
-  "t#1e3whcj": 1794249945500,
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hhX1U4aHV4OTRSb3JZRDZPQ1NEYWtzVDRVYU5jX2tUMVNpU2NZakVrN0hjRTV1Qy1vb2k1cElOOUxXZi1GeEdXX1B2WlhRMEZXUHMwWXlfNWs1TlpaR1FhLWliZEZpN3JIaHd4bWFmcmRTdGFFRTQyZWJsTjQ2TVE3bGNyMTY4dnFHVlk5Y0pIOGFLUExRVnFZTE52bkJncHJ1YUFTZG9RQk1RXzJBZDJn?oc=5": 1794250056649,
-  "t#1azcyfo": 1794250056649,
-  "https://spectrum.ieee.org/agentic-robotics": 1794250166333,
-  "t#1wpfzkx": 1794250166333,
-  "https://www.digitaljournal.com/article/your-next-customer-could-be-an-ai-why-digital-identity-is-heading-for-a-reset/": 1794250291337,
-  "t#1jjd5wz": 1794250291337,
-  "https://siliconangle.com/2026/11/09/meta-introduces-muse-ember-to-power-cost-efficient-ai-agents/": 1794275330188,
-  "t#102nnrn": 1794275330188,
-  "https://www.theguardian.com/business/2026/nov/10/qantas-850-job-cuts-outsource-work-to-india-ai-overhaul": 1794275439833,
-  "t#1b6gdlk": 1794275439833,
   "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/": 1794275504513,
   "t#1xa7q1y": 1794275504513,
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUW5jUEJQcTJlaE9wXzNZdkZ0UHROcHBDeEJCZE5aS3FBeE12RU93aUdINWNSMUdwQWU1Qi16UnNPd2RWS3FsVnhYTlJYN0p1bmJDZVB4cGdwV0RTRWw1NE9PUG1BT2xCTTFWZTFJbjYwOXNGZ2wxX1BhWThOWThLdFVxQW5JaXZzRzR6SnVzRW1Yd2lmT3VVcg?oc=5": 1794275618333,
@@ -1999,8 +1987,20 @@
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5": 1798844295683,
   "t#clc4hh": 1798844295683,
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": 1798844303580,
-  "t#1e9vxqz": 1798844303580
+  "t#1e9vxqz": 1798844303580,
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWh4UWtjYVZsOTM0Z2puNkxHeVd6bjM2MHNBUWlXT1czZnl6S2JBUGtuOUxzUWZuNzlDLU1iOWlmYkJXVGJGOEhMaGhqYjVrellITG1PdU9FM3dzWFo2XzhUTGVlWXBfaVg0SkxORnJFYjJkT1I4aFltZGl2OVp5Z204enJ2bUFwM1V1dGQ0d01pTEZ1dGMyVG4xa2E1R2xUMWlNdTk0dFlVajRwV2owT2VCaHhyNFZDVjQteHM0dzFPQQ?oc=5": 1798887034087,
+  "t#zx8ddf": 1798887034087,
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9RbVJYdV9RUkRDWEdnZXpnR1I0TEN4VXlnX1VNa3IwcVQ2d3hLY0V1RlpUeGNOYVVSS0ZsM2Z2M0FSZmJOSGQwdW5ZVkJTTVREbkNXeVhyOTFBUmpzYlNfQVNKczB2NFIzNUFmY2pOOFExQ3F3VHB5bmhaSWlPYTF0NW44Y2otTWZ3?oc=5": 1798887047609,
+  "t#1xvlgj4": 1798887047609,
+  "https://simonwillison.net/2027/Jan/2/trivial/": 1798887071030,
+  "t#brzrx0": 1798887071030,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnNPc2lFdHdEU2dNOXlsYlUxTmVYSDJZaTlBUXpMcnBvMkZ0ZTl0ZDREQUY0aFNmMW93X0dtVjZ2emlTaXFSdGQzWlRtLWJDdlA1UkVhN1ctS0t5bHEzTENqeXN1c3Y1S0M5Qk8tSkRRYklLdEdxQjh1QUxmdUZia2kwT3MzSFZkeVQ5eGZGNzBmMktiX3VJTjlMdGhOOU9VLUYyaUl6Y0NVQQ?oc=5": 1798887109749,
+  "t#db7lyy": 1798887109749,
+  "https://www.unite.ai/noah-labs-offline-ai-coding-agents/": 1798887182464,
+  "t#xprc4b": 1798887182464,
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": 1798887199453,
+  "t#48cotk": 1798887199453
  },
- "totalSent": 1156,
- "lastRun": 1798860683724
+ "totalSent": 1162,
+ "lastRun": 1798887199953
 }
